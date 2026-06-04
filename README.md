@@ -1,8 +1,8 @@
-# 📋 Career Tracker
+# Career Tracker
 
 Aplikasi desktop untuk melacak dan mengelola aplikasi pekerjaan Anda. Aplikasi ini membantu Anda mengorganisir data perusahaan, melacak status aplikasi, dan menganalisis proses pencarian kerja Anda dengan dashboard yang informatif.
 
-## ✨ Fitur Utama
+## Fitur Utama
 
 - **Dashboard**: Ringkasan statistik dan overview aplikasi pekerjaan Anda
 - **Manajemen Perusahaan**: Tambah, edit, hapus data perusahaan dengan detail lengkap
@@ -11,7 +11,7 @@ Aplikasi desktop untuk melacak dan mengelola aplikasi pekerjaan Anda. Aplikasi i
 - **Export Data**: Export data aplikasi ke format Excel (XLSX)
 - **User-Friendly Interface**: UI modern dengan Tailwind CSS
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 ### Frontend
 - **React** 19.1.0 - UI Framework
@@ -29,7 +29,7 @@ Aplikasi desktop untuk melacak dan mengelola aplikasi pekerjaan Anda. Aplikasi i
 ### Utilities
 - **XLSX** 0.18.5 - Excel Export
 
-## 📋 Persyaratan Sistem
+## Persyaratan Sistem
 
 - **Node.js** v16 atau lebih tinggi
 - **Rust** 1.70 atau lebih tinggi (untuk development)
@@ -38,7 +38,7 @@ Aplikasi desktop untuk melacak dan mengelola aplikasi pekerjaan Anda. Aplikasi i
 ### Setup Environment Rust
 Jika belum menginstall Rust, kunjungi [https://rustup.rs/](https://rustup.rs/) dan ikuti instruksi.
 
-## � Download & Instalasi
+## Download & Instalasi
 
 ### Untuk User Biasa (No Development Required)
 
@@ -56,7 +56,7 @@ Jika belum menginstall Rust, kunjungi [https://rustup.rs/](https://rustup.rs/) d
    - Aplikasi langsung running - tidak perlu install!
    - Bisa disimpan di USB drive
 
-👉 **[Download Latest Release](https://github.com/yourusername/career-tracker/releases)** 👈
+**[Download Latest Release](https://github.com/yourusername/career-tracker/releases)**
 
 ### Persyaratan Sistem (User)
 - Windows 10 atau lebih tinggi
@@ -65,7 +65,7 @@ Jika belum menginstall Rust, kunjungi [https://rustup.rs/](https://rustup.rs/) d
 
 ---
 
-## 🚀 Quick Start (Untuk Developers)
+## Quick Start (Untuk Developers)
 
 ### 1. Clone Repository
 ```bash
@@ -99,9 +99,9 @@ Setelah build selesai, file-file tersedia di `src-tauri/target/release/bundle/`:
 - **MSI Installer**: `Career Tracker_0.1.0_x64_en-US.msi` (Recommended)
 - **Portable EXE**: `career-tracker.exe` (No installation needed)
 
-👉 **[Lihat Panduan Distribusi](DISTRIBUTION.md)** untuk cara share executable ke users
+**[Lihat Panduan Distribusi](DISTRIBUTION.md)** untuk cara share executable ke users
 
-## 📁 Struktur Project
+## Struktur Project
 
 ```
 career-tracker/
@@ -144,7 +144,7 @@ career-tracker/
 └── README.md                    # This file
 ```
 
-## 🗄️ Database Schema
+## Database Schema
 
 Aplikasi menggunakan SQLite dengan skema berikut:
 
@@ -157,7 +157,7 @@ Aplikasi menggunakan SQLite dengan skema berikut:
 
 Lihat `src-tauri/migrations/001_init.sql` untuk detail lengkap.
 
-## 🔧 Development Commands
+## Development Commands
 
 ```bash
 # Start dev server
@@ -176,18 +176,18 @@ npm run preview
 npm run tauri build
 ```
 
-## 💾 Database Management
+## Database Management
 
 Database SQLite disimpan secara lokal di:
 - **Windows**: `%APPDATA%/career-tracker/career-tracker.db`
 - **macOS**: `~/Library/Application Support/career-tracker/career-tracker.db`
 - **Linux**: `~/.local/share/career-tracker/career-tracker.db`
 
-## 📝 Environment Variables
+## Environment Variables
 
 Tidak ada environment variables yang diperlukan untuk menjalankan aplikasi di development mode.
 
-## 🐛 Troubleshooting
+## Troubleshooting
 
 ### Port 1420 sudah digunakan
 Ubah port di `vite.config.ts`:
@@ -206,7 +206,7 @@ server: {
 1. Hapus database lama di folder AppData
 2. Jalankan aplikasi kembali (database akan dibuat otomatis)
 
-## 📦 Distribution
+## Distribution
 
 ### Cara Share Aplikasi ke Users
 
@@ -233,9 +233,9 @@ src-tauri/target/release/bundle/
     └── career-tracker.exe                   ← Portable
 ```
 
-👉 **[Panduan Distribusi Lengkap](DISTRIBUTION.md)** - Step-by-step cara release & share aplikasi
+**[Panduan Distribusi Lengkap](DISTRIBUTION.md)** - Step-by-step cara release & share aplikasi
 
-## 🤝 Contributing
+## Contributing
 
 Kontribusi dipersilakan! Silakan:
 1. Fork repository
@@ -244,15 +244,15 @@ Kontribusi dipersilakan! Silakan:
 4. Push ke branch (`git push origin feature/AmazingFeature`)
 5. Buat Pull Request
 
-## 📄 License
+## License
 
 Project ini menggunakan lisensi MIT. Lihat file `LICENSE` untuk detail.
 
-## 👤 Author
+## Author
 
 - **Oscar** - Initial work
 
-## 📞 Support
+## Support
 
 Jika ada pertanyaan atau issue, silakan buka GitHub Issues atau hubungi melalui email.
 
