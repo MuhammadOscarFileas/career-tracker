@@ -1,0 +1,55 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Dependencies
+node_modules
+package-lock.json
+yarn.lock
+
+# Production builds
+dist
+dist-ssr
+*.local
+
+# Rust/Cargo (Tauri backend)
+src-tauri/target/
+Cargo.lock
+**/*.rs.bk
+
+# Database (local development)
+src-tauri/career-tracker.db
+*.db
+*.db-shm
+*.db-wal
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+.env.*.vault
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+*.iml
+
+# Cache
+.eslintcache
+.stylelintcache
+
+# Testing
+coverage/
+.nyc_output/
